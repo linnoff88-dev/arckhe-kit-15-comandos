@@ -1,4 +1,4 @@
-[![arckhe-kit-15-comandos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-15-comandos/)
+[![arckhe-kit-15-comandos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/index.html)
 
 # Kit 15 Comandos — o Claude mudou
 
@@ -21,4 +21,4 @@ Comandos conferidos no Claude Code 2.1.303 (out/2026); os que podem variar estã
 - `src/{pt,en,es}.json` — todo o texto · `src/build.py` — gera `guia/` · `kit/` — modelos do kit
 - `video/` — scripts do explicativo e das imagens
 
-Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-kit-15-comandos)
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/index.html)
