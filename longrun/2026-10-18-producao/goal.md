@@ -13,7 +13,7 @@ Anthropic, anedotas). Tese ARCKHÉ: de prompt detalhado para contexto, execuçê
 ## Pronto quando (comando → saída esperada)
 1. `gh repo view linnoff88-dev/kit-15-comandos --json visibility -q .visibility` → `PUBLIC`
 2. `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-/guia/` (e en/ es/) → `200`
-3. `curl -sIL https://github.com/linnoff88-dev/kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip | grep -c "200"` → ≥1
+3. `curl -sIL https://github.com/linnoff88-dev/arckhe-kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip | grep -c "200"` → ≥1
 4. `grep -ciE "agentic academy|boris|tarik|cherny" guia/index.html guia/en/index.html guia/es/index.html` → 0 em cada
 5. `ffprobe` do 16:9 → 1920x1080, duraçêo ≥ 180 s (saiu 204 s: o avatar fala mais rápido que 800 car/min); do r7ex → 1080x1920, < 60 s
 6. YouTube lives4: ID do 16:9 (yt-pubx) + r7ex na fila do r7ex com canal lives4

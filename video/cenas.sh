@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ilustrações do kit-15-comandos (página + vídeo), 3 por vez
-G=~/projetos/kit-15-comandos/video/gerar_img.sh; O=~/projetos/output/explica-kit-15-comandos
+G=~/projetos/arckhe-kit-15-comandos/video/gerar_img.sh; O=~/projetos/output/explica-kit-15-comandos
 run(){ "$G" "$O" "$@"; }
 run 01-capa "Escritório claro e moderno. A PROFISSIONAL, tranquila, de braços cruzados, observa o ROBÔ trabalhar sozinho numa bancada; ao lado do robô, uma pilha de caixas entregues, cada uma com um selo verde de verificado. Deixe o terço de cima da imagem com fundo limpo para o título." "MENOS INSTRUÇêO, MAIS PROVA" &
 run 02-tese "Três pedestais lado a lado numa sala clara: no primeiro uma pasta de arquivos pequena e organizada, no segundo uma engrenagem girando, no terceiro um grande selo de verificado; a PROFISSIONAL aponta para os três enquanto o ROBÔ observa." &

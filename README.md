@@ -1,8 +1,8 @@
 ï»¿# Kit 15 Comandos ê¢â¬â o Claude mudou
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -10,7 +10,7 @@
 Claude Code (e outros agentes), como implementar cada uma, cuidados, prêÂ³ximos kits e o que a comunidade jêÂ¡ tem.
 
 - Guia: https://linnoff88-dev.github.io/arckhe-/guia/ ([EN](https://linnoff88-dev.github.io/arckhe-/guia/en/) êÂ· [ES](https://linnoff88-dev.github.io/arckhe-/guia/es/))
-- Kit para baixar: [kit-15-comandos.zip](https://github.com/linnoff88-dev/kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip) êÂ· pasta [`kit/`](kit/)
+- Kit para baixar: [kit-15-comandos.zip](https://github.com/linnoff88-dev/arckhe-kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip) êÂ· pasta [`kit/`](kit/)
 
 ## As cinco camadas
 1. **Skills** ê¢â¬â skill menor (sêÂ³ correêÂ§êÂµes), avaliar com e sem, gravar a tarefa.
@@ -30,6 +30,6 @@ LicenêÂ§a MIT êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

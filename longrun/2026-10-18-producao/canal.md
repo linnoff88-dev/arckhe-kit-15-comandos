@@ -5,4 +5,4 @@ Nêo é estado da tarefa (isso vai em state/plan/progress). Preencha cedo — o 
 
 Formato: `- AAAA-MM-DD HH:MM · fato|aprendizado|glossário|armadilha · texto`
 
-- 2026-10-18 · fato · avatar 16:9 HeyGen id 600e0fbe0c0a4e3c99da82fdf7bb45bd (EXPLICA-KIT-15-COMANDOS-PT-B01-v1), baixar.log em output/explica-kit-15-comandos/logs
+- 2026-10-18 · fato · avatar 16:9 HeyGen id 600e0fbe0c0a4e3c99da82fdf7bb45bd (EXPLICA-KIT-15-COMANDOS-PT-B01-v1), baixar.log em output/explica-arckhe-kit-15-comandos/logs
