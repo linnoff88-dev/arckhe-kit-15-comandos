@@ -1,35 +1,24 @@
-ï»¿# Kit 15 Comandos ê¢â¬â o Claude mudou
+[![arckhe-kit-15-comandos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-15-comandos/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Kit 15 Comandos — o Claude mudou
 
+**Menos instrução, menos tokens, mais prova.** Guia grátis do ARCKHÉ AI com 15 mudanças no jeito de trabalhar com o
+Claude Code (e outros agentes), como implementar cada uma, cuidados, próximos kits e o que a comunidade já tem.
 
-**Menos instruêÂ§êÂ£o, menos tokens, mais prova.** Guia grêÂ¡tis do ARCKHÉ AI com 15 mudanêÂ§as no jeito de trabalhar com o
-Claude Code (e outros agentes), como implementar cada uma, cuidados, prêÂ³ximos kits e o que a comunidade jêÂ¡ tem.
-
-- Guia: https://linnoff88-dev.github.io/arckhe-/guia/ ([EN](https://linnoff88-dev.github.io/arckhe-/guia/en/) êÂ· [ES](https://linnoff88-dev.github.io/arckhe-/guia/es/))
-- Kit para baixar: [kit-15-comandos.zip](https://github.com/linnoff88-dev/arckhe-kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip) êÂ· pasta [`kit/`](kit/)
+- Guia: https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/ ([EN](https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/en/) · [ES](https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/es/))
+- Kit para baixar: [kit-15-comandos.zip](https://github.com/linnoff88-dev/arckhe-kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip) · pasta [`kit/`](kit/)
 
 ## As cinco camadas
-1. **Skills** ê¢â¬â skill menor (sêÂ³ correêÂ§êÂµes), avaliar com e sem, gravar a tarefa.
-2. **Modelo e configuraêÂ§êÂµes** ê¢â¬â trocar de modelo custa cache, esforêÂ§o êÂ© a alavanca, advisor, padrêÂµes melhoraram.
-3. **Plano e prova** ê¢â¬â plano êÂ© para o humano, `/goal` com prova, hook de Stop que confere.
-4. **Contexto e delegaêÂ§êÂ£o** ê¢â¬â janela grande nêÂ£o êÂ© memêÂ³ria, subagente ou fork, workflows de vêÂ¡rios agentes.
-5. **Rodando sem vocêÂª** ê¢â¬â rotinas por evento, sessêÂµes na nuvem.
+1. **Skills** — skill menor (só correções), avaliar com e sem, gravar a tarefa.
+2. **Modelo e configurações** — trocar de modelo custa cache, esforço é a alavanca, advisor, padrões melhoraram.
+3. **Plano e prova** — plano é para o humano, `/goal` com prova, hook de Stop que confere.
+4. **Contexto e delegação** — janela grande não é memória, subagente ou fork, workflows de vários agentes.
+5. **Rodando sem você** — rotinas por evento, sessões na nuvem.
 
-Comandos conferidos no Claude Code 2.1.303 (out/2026); os que podem variar estêÂ£o marcados no guia.
+Comandos conferidos no Claude Code 2.1.303 (out/2026); os que podem variar estão marcados no guia.
 
 ## Estrutura
-- `src/{pt,en,es}.json` ê¢â¬â todo o texto êÂ· `src/build.py` ê¢â¬â gera `guia/` êÂ· `kit/` ê¢â¬â modelos do kit
-- `video/` ê¢â¬â scripts do explicativo e das imagens
+- `src/{pt,en,es}.json` — todo o texto · `src/build.py` — gera `guia/` · `kit/` — modelos do kit
+- `video/` — scripts do explicativo e das imagens
 
-LicenêÂ§a MIT êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-kit-15-comandos)

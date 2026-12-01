@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kit de 15 comandos — menos instrucciones, más pruebas</title>
 <meta name="description" content="Claude Code cambió: 15 comandos y funciones para trabajar con menos instrucciones, usar menos tokens y demostrar que el trabajo terminó. Cómo implementar cada uno, un kit para descargar y lo que la comunidad ARCKHÉ ya tiene. Gratis, de ARCKHÉ AI.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/es/">
 <meta property="og:title" content="Kit de 15 comandos — menos instrucciones, más pruebas">
 <meta property="og:description" content="Claude Code cambió: 15 comandos y funciones para trabajar con menos instrucciones, usar menos tokens y demostrar que el trabajo terminó. Cómo implementar cada uno, un kit para descargar y lo que la comunidad ARCKHÉ ya tiene. Gratis, de ARCKHÉ AI.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-es.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/assets/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1100px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -119,7 +120,7 @@
   .st{font-size:.72rem;font-weight:600;border-radius:99px;padding:.2em .7em;white-space:nowrap}
   .st.ok{background:rgba(34,197,94,.14);color:#22c55e;border:1px solid rgba(34,197,94,.4)}
   .st.conferir{background:rgba(250,204,21,.12);color:var(--amb);border:1px solid rgba(250,204,21,.4)}
-  body.light .st.conferir{color:#854d0e}
+  body.light .st.conferir{color:#6C67BD}
   .dica .lb{font:700 .74rem Sora;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:4px}
   .dica p{margin:0;color:var(--txt);font-size:.95rem}
   .dica ol{margin:0;padding-left:1.2em;font-size:.93rem} .dica ol li{margin:.25em 0}
@@ -134,9 +135,9 @@
   ul.arq{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px} @media(max-width:700px){ul.arq{grid-template-columns:1fr}}
   ul.arq li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:flex;flex-direction:column;min-width:0}
   ul.arq code{font-family:'JetBrains Mono',monospace;font-size:.86rem;color:var(--amb);overflow-wrap:anywhere} ul.arq span{color:var(--mut);font-size:.9rem}
-  body.light ul.arq code{color:#854d0e}
+  body.light ul.arq code{color:#6C67BD}
   .grid.g3{grid-template-columns:repeat(3,1fr)} @media(max-width:900px){.grid.g3{grid-template-columns:1fr 1fr}} @media(max-width:560px){.grid.g3{grid-template-columns:1fr}}
-  .kitf .eixo{color:var(--amb);font-size:.84rem;margin-top:.5em} body.light .kitf .eixo{color:#854d0e}
+  .kitf .eixo{color:var(--amb);font-size:.84rem;margin-top:.5em} body.light .kitf .eixo{color:#6C67BD}
   .grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
   .grupo h3{font-size:1rem;margin:0 0 .5em} .grupo a{display:block;padding:.3em 0;border-bottom:1px solid var(--line);font-size:.93rem}
   .vids{display:grid;grid-template-columns:2fr 1fr;gap:20px;align-items:start} @media(max-width:820px){.vids{grid-template-columns:1fr}}
@@ -144,7 +145,7 @@
   .vids .v916 video{max-width:360px;margin:0 auto}
   .vids h3{font-size:1rem;margin:0 0 .6em} .vids p{margin:.6em 0 0;font-size:.88rem}
   table.cola{width:100%;border-collapse:collapse} table.cola td{padding:12px;border-bottom:1px solid var(--line)} table.cola td:first-child{font-family:Sora;font-weight:800;color:var(--amb);white-space:nowrap}
-  body.light table.cola td:first-child{color:#854d0e}
+  body.light table.cola td:first-child{color:#6C67BD}
   .tip{border-left:3px solid var(--amb);background:rgba(250,204,21,.08);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0 0;color:var(--txt)}
 </style>
 </head>
@@ -161,7 +162,7 @@
     <a class="sec" href="#tese">Tesis</a><a class="sec" href="#dicas">15 consejos</a><a class="sec" href="#kit">Kit</a><a class="sec" href="#comunidade">Comunidad</a><a class="sec" href="#video">Video</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/kit-15-comandos" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-kit-15-comandos" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -174,13 +175,13 @@
       <p class="lead">Los modelos ya son lo bastante buenos como para prescindir de muchas instrucciones largas. Ahora el juego es otro: dar el contexto adecuado, dejar que el agente trabaje y exigir pruebas de que terminó.</p>
       <div class="cta"><a class="btn" href="#dicas">Ver los 15 consejos</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip">Descargar el kit (.zip)</a></div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: robot humanoide de visor negro trabajando en una mesa con quince tarjetas luminosas"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: robot humanoide de visor negro trabajando en una mesa con quince tarjetas luminosas"></figure>
   </div>
 </header>
 <section id="resumo" class="resumo"><div class="wrap"><span class="chip">En resumen</span><p>Esta es una guía gratis para quienes usan Claude Code (y casi todo también sirve para Codex y otros agentes). Son 15 cambios en cinco capas: skills, modelo y configuración, plan y pruebas, contexto y delegación, y trabajo en marcha sin ti. Para cada uno verás qué cambió, cómo implementarlo con el comando exacto y qué tiene ya la comunidad ARCKHÉ sobre el tema. Al final hay un kit para descargar, con plantillas listas, y una lista de los próximos kits que vamos a crear.</p></div></section>
 <section id="tese"><div class="wrap">
   <span class="chip">La tesis</span><h2>Del prompt detallado al contexto, la ejecución y las pruebas</h2><p class="sub">Antes escribíamos trescientas líneas para enseñarle al agente a trabajar. Hoy ya sabe hacerlo. Lo que no sabe es tu contexto, y nadie garantiza que haya terminado si no pides pruebas.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner en cuadrícula: skills, modelo, pruebas, contexto, delegación, sin ti" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner en cuadrícula: skills, modelo, pruebas, contexto, delegación, sin ti" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3"><div class="card"><h3>🧭 Contexto</h3><p>Dale al agente solo lo que no puede descubrir por sí mismo: tu negocio, tus reglas y dónde están las cosas. Guárdalo en archivos pequeños que se consultan cuando hacen falta.</p></div><div class="card"><h3>⚙️ Ejecución</h3><p>Deja que el agente trabaje, delegue y continúe. Los valores predeterminados mejoraron; cambiarlo todo suele empeorar las cosas.</p></div><div class="card"><h3>✅ Verificación</h3><p>«Terminé» no es una prueba. Hace falta una prueba aprobada, un archivo generado y un verificador que revise antes de permitir que se detenga.</p></div></div>
 </div></section>
 <section id="dicas"><div class="wrap">
@@ -192,19 +193,19 @@
   <code class="cmd">SKILL.md breve</code>
   <div class="lb">Qué cambió</div><p>El modelo ya escribe bien, organiza la información y evita el texto robótico sin recetas. Una skill larga repite lo que ya sabe y ocupa contexto. Solo debe guardar lo que hace mal y el conocimiento que solo tú tienes.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Haz la tarea sin ninguna skill, en una sesión limpia.</li><li>Anota solo lo que salió mal o fue distinto de cómo lo haces tú.</li><li>La skill se convierte en esta lista: correcciones, nombres, rutas y excepciones de tu negocio.</li><li>Revísala cada vez que cambies de modelo: quita de la skill lo que ahora hace bien.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Skills v6 (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Crear Agent Skills ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Skills v6 (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Crear Agent Skills ↗</a></div>
 </article><article class="dica" id="d2">
   <div class="top"><span class="n">2</span><h4>Evalúa con y sin la skill</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">claude plugin eval --ablation with-without</code>
   <div class="lb">Qué cambió</div><p>Una buena skill mejora el resultado. La comparación es sencilla: la misma tarea con la skill y sin ella. Si no mejora, recórtala o elimínala.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Escribe de 3 a 5 casos reales de la tarea e indica qué cuenta como un buen resultado.</li><li>Ejecuta la misma tarea con la skill y sin ella (la evaluación del plugin ya se encarga de la versión «sin»).</li><li>Compara la puntuación: si baja o empata, recorta líneas; si sigue empatando, elimínala.</li><li>Guarda los casos: serán la prueba de la próxima versión de la skill.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Auditar Skills ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Auditoria de Ablaçêo (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">audit-ablacaocc ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Auditar Skills ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Auditoria de Ablaçêo (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">audit-ablacaocc ↗</a></div>
 </article><article class="dica" id="d3">
   <div class="top"><span class="n">3</span><h4>Graba la tarea y conviértela en una skill</h4><span class="st conferir">compruébalo en tu versión</span></div>
   <code class="cmd">Record a skill (app desktop)</code>
   <div class="lb">Qué cambió</div><p>En vez de escribir la skill, haces la tarea una vez y el agente observa. Como solo registra lo que no podría saber por sí mismo, la skill queda breve.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>En la aplicación de escritorio, usa la grabación de skills y haz la tarea como siempre.</li><li>Si no tienes esa función: haz la tarea con el agente y al final pídele «enumera solo lo que tuve que corregir».</li><li>Lee la skill generada y quita lo obvio.</li><li>Sigue el consejo 2 antes de adoptarla.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Skills v6 (curso) ↗</a><a href="https://eventos.ARCKHÉ.pro/skills/" target="_blank" rel="noopener">Área de Skills ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Skills v6 (curso) ↗</a><a href="https://eventos.ARCKHÉ.pro/skills/" target="_blank" rel="noopener">Área de Skills ↗</a></div>
 </article></div>
 </div><div class="camada" id="c-modelo">
   <div class="cab"><figure class="ill"><img src="../assets/c2-modelo.jpg" alt="Panel con un único selector de modelo bloqueado y un botón de esfuerzo que baja de alto a medio" loading="lazy"></figure><div><span class="rot">Capa 2</span><h3>Modelo y configuración</h3><p>Elige un modelo, quédate con él y usa el nivel de esfuerzo como palanca.</p></div></div>
@@ -213,25 +214,25 @@
   <code class="cmd">/model</code>
   <div class="lb">Qué cambió</div><p>Cada modelo guarda su propia caché de la conversación. Cambiar a mitad de camino obliga a volver a leer todo el historial, sin descuento, y otra vez al regresar. Un modelo más pequeño también puede necesitar más intentos: que sea barato por token no significa que sea barato por tarea.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Elige el modelo al empezar el trabajo y quédate con él.</li><li>¿Una pregunta fácil a mitad de camino? Pide «una respuesta rápida, sin pensarlo demasiado» en vez de cambiar de modelo.</li><li>¿Necesitas otro modelo? Abre otra sesión para esa tarea.</li><li>Vigila el consumo con /context y /usage.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">cccache (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">5-mods · Cache Keeper ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">cccache (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">5-mods · Cache Keeper ↗</a></div>
 </article><article class="dica" id="d5">
   <div class="top"><span class="n">5</span><h4>El esfuerzo es la palanca</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">claude --effort medium</code>
   <div class="lb">Qué cambió</div><p>En vez de cambiar a un modelo inferior, baja el nivel de esfuerzo. Un esfuerzo alto no siempre es mejor: el modelo puede pensar demasiado y gastar de más.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Deja el esfuerzo predeterminado para la mayor parte del trabajo.</li><li>Tarea sencilla y repetitiva: esfuerzo bajo.</li><li>Súbelo solo cuando un problema difícil te atasque y luego vuelve a bajarlo.</li><li>Para toda la sesión: claude --effort low|medium|high.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Maestro Roteador ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">StickShift ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Maestro Roteador ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">StickShift ↗</a></div>
 </article><article class="dica" id="d6">
   <div class="top"><span class="n">6</span><h4>Advisor: usa el modelo potente solo cuando hace falta</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">/advisor</code>
   <div class="lb">Qué cambió</div><p>Un modelo más barato hace el trabajo y consulta a uno más potente solo en decisiones difíciles: antes de elegir el rumbo, cuando se repite el mismo error y antes de decir que terminó. Activar advisor no rompe la caché de la sesión.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>En una sesión con un modelo intermedio, activa advisor con el modelo potente.</li><li>Deja que el agente decida cuándo consultar.</li><li>Función experimental: comprueba si te conviene según tu plan.</li><li>Con una suscripción, suele ser más sencillo quedarse con un solo modelo.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">DeepClaudeX (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Maestro Roteador ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">DeepClaudeX (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Maestro Roteador ↗</a></div>
 </article><article class="dica" id="d7">
   <div class="top"><span class="n">7</span><h4>Los valores predeterminados mejoraron</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">/config</code>
   <div class="lb">Qué cambió</div><p>El modelo, el esfuerzo, los permisos y el momento de compactar ya vienen ajustados para cada modelo. Quien cambia todo «para mejorarlo» suele empeorarlo.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Empieza con los valores predeterminados.</li><li>Cambia una configuración solo cuando algo salga mal y anota el motivo.</li><li>¿Hiciste un cambio? Mide antes y después (el consejo 2 también sirve aquí).</li><li>Revisa lo que cambiaste hace meses: quizá ya no haga falta.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">faxina-agentes ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Auditoria de Ablaçêo ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">faxina-agentes ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Auditoria de Ablaçêo ↗</a></div>
 </article></div>
 </div><div class="camada" id="c-prova">
   <div class="cab"><figure class="ill"><img src="../assets/c3-prova.jpg" alt="Robot de visor negro que entrega una caja a un inspector que la revisa con una lupa y un sello verde" loading="lazy"></figure><div><span class="rot">Capa 3</span><h3>Plan y pruebas</h3><p>El plan es para que tú lo apruebes. Las pruebas evitan que alguien tenga que creer a ciegas.</p></div></div>
@@ -240,19 +241,19 @@
   <code class="cmd">Shift+Tab · --permission-mode plan</code>
   <div class="lb">Qué cambió</div><p>El modelo ya planifica bien sin el modo de planificación. Lo que sigue siendo útil es el plan para ti: definir el objetivo, los límites y qué significa terminar. Cambiar un plan cuesta mucho menos que deshacer cien líneas.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Trabajo grande o confuso: pídele al agente que te haga preguntas y guarde el plan en un archivo.</li><li>Empieza a construir en una sesión nueva, leyendo ese archivo.</li><li>Trabajo que cabe en un párrafo: omite el plan y escribe solo el objetivo, qué significa terminar y los límites.</li><li>¿Quieres bloquear los cambios hasta aprobarlos? En ese caso, el modo de planificación todavía ayuda.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">War Game Prompt ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">War Game Prompt ↗</a></div>
 </article><article class="dica" id="d9">
   <div class="top"><span class="n">9</span><h4>/goal necesita pruebas</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">/goal &lt;condiçêo com prova&gt;</code>
   <div class="lb">Qué cambió</div><p>/goal hace que el agente continúe hasta cumplir una condición. Pero quien verifica solo lee la conversación: no abre archivos ni ejecuta pruebas. Si el agente dice «terminé», le cree.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Primero, pídele al agente un script de verificación con reglas objetivas (por ejemplo, checa.sh).</li><li>Escribe la condición con pruebas: «checa.sh pasa y muestras el resultado».</li><li>Incluye lo que no puede cambiar y un límite de iteraciones.</li><li>Ejemplo: /goal checa.sh pasa y el resultado aparece aquí; el modelo no cambia; detente después de 15 iteraciones.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">5-mods · Goal Meter ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">5-mods · Goal Meter ↗</a></div>
 </article><article class="dica" id="d10">
   <div class="top"><span class="n">10</span><h4>Hook que verifica antes de detenerse</h4><span class="st conferir">compruébalo en tu versión</span></div>
   <code class="cmd">hook Stop · type prompt | agent</code>
   <div class="lb">Qué cambió</div><p>El hook se ejecuta siempre en el momento adecuado, sin depender de la voluntad del modelo. Ahora puede ser un prompt o un agente: cuando Claude intenta detenerse, otro modelo revisa el trabajo y dice «puedes parar» o «no puedes, porque…». El motivo vuelve como la siguiente instrucción.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Pídele al propio Claude: «añade un hook de Stop que compruebe X antes de permitir que se detenga».</li><li>Tipo prompt: solo lee la conversación; es rápido y barato.</li><li>Tipo agente: abre archivos y verifica de verdad (experimental).</li><li>Úsalo para reglas que no pueden fallar: «nunca envíes correos al cliente; solo prepara borradores».</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Automaçêo &amp; Hooks (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">ARCKHÉ-mods ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Automaçêo &amp; Hooks (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">ARCKHÉ-mods ↗</a></div>
 </article></div>
 </div><div class="camada" id="c-contexto">
   <div class="cab"><figure class="ill"><img src="../assets/c4-contexto.jpg" alt="Archivo con cajones pequeños etiquetados con iconos y un robot que abre solo uno" loading="lazy"></figure><div><span class="rot">Capa 4</span><h3>Contexto y delegación</h3><p>Una ventana grande no es una buena memoria. Guarda la información en archivos y delega bien.</p></div></div>
@@ -261,19 +262,19 @@
   <code class="cmd">/context · /clear · /compact</code>
   <div class="lb">Qué cambió</div><p>Tener espacio para un millón de tokens no significa recordarlo todo. Las pruebas de recuperación muestran que la precisión baja cuando se llena el contexto. Una ventana más grande también ofrece más espacio para perder detalles.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Guarda el contexto reutilizable en archivos pequeños, organizados en carpetas.</li><li>En CLAUDE.md, deja solo referencias: «para X, lee carpeta/x.md».</li><li>Trabajo largo: guarda un handoff, usa /clear y retómalo con /prime.</li><li>Usa /context para ver qué está ocupando espacio.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">skillmanager3x ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">agente-claude-codex ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">camada-contexto ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">skillmanager3x ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">agente-claude-codex ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">camada-contexto ↗</a></div>
 </article><article class="dica" id="d12">
   <div class="top"><span class="n">12</span><h4>Subagente o fork</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">subagente · fork</code>
   <div class="lb">Qué cambió</div><p>Un subagente empieza desde cero, recibe solo lo que le das y devuelve solo el resultado: así la conversación principal queda limpia. Un fork es una copia de la conversación: conoce todo lo que se dijo y aprovecha la misma caché. Claude ya elige entre los dos por su cuenta.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Tarea aislada (generar una imagen, buscar un dato): subagente.</li><li>Tarea paralela que necesita todo el historial: fork.</li><li>Deja que Claude elija; pide un fork solo cuando sepas que necesitas el historial.</li><li>Recuerda: es posible que el subagente no lea tu CLAUDE.md. Incluye las reglas en la solicitud.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Subagentes (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Arquiteto de Execuçêo ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Subagentes (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Arquiteto de Execuçêo ↗</a></div>
 </article><article class="dica" id="d13">
   <div class="top"><span class="n">13</span><h4>Flujos de trabajo con varios agentes</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">/config → Dynamic workflow size</code>
   <div class="lb">Qué cambió</div><p>Para una investigación en profundidad, Claude crea un flujo con varios agentes que buscan desde distintos ángulos, contrastan las fuentes y descartan lo que no se sostiene antes de mostrártelo.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Úsalo solo cuando la tarea lo requiera: investigación, comparación o verificación cruzada.</li><li>Primero, en /config, configura el tamaño del flujo como pequeño (menos de cinco agentes).</li><li>Define qué se considera una buena respuesta y qué fuentes se aceptan.</li><li>Comprueba el costo después de la primera ronda.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">7conselho ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">STORM Research (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Multiagentes (curso) ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">7conselho ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">STORM Research (curso) ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Multiagentes (curso) ↗</a></div>
 </article></div>
 </div><div class="camada" id="c-sem-voce">
   <div class="cab"><figure class="ill"><img src="../assets/c5-sem-voce.jpg" alt="Oficina de noche, con la laptop cerrada y robots trabajando en una sala de servidores en una pantalla grande de la pared" loading="lazy"></figure><div><span class="rot">Capa 5</span><h3>En marcha sin ti</h3><p>Con la verificación garantizada, el trabajo puede seguir aunque la computadora esté apagada.</p></div></div>
@@ -282,13 +283,13 @@
   <code class="cmd">/schedule (ou /routines)</code>
   <div class="lb">Qué cambió</div><p>Las rutinas ejecutan Claude en la nube. Además de programarlas por horario, pueden iniciarse con una solicitud web o un evento de GitHub, como un pull request nuevo. Cualquier sistema que envíe una solicitud a la URL activa el agente.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Crea la rutina con un nombre, una solicitud, un repositorio y un activador.</li><li>Activador por API (compruébalo en tu versión): recibirás una URL y un token. Guarda el token como una contraseña.</li><li>Deja solo los conectores que use esta rutina.</li><li>Añade la verificación (consejos 9 y 10) antes de dejarla funcionar sola.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">LOOP-R ↗</a><a href="https://eventos.ARCKHÉ.pro/rsi/" target="_blank" rel="noopener">Área de RSI ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">LOOP-R ↗</a><a href="https://eventos.ARCKHÉ.pro/rsi/" target="_blank" rel="noopener">Área de RSI ↗</a></div>
 </article><article class="dica" id="d15">
   <div class="top"><span class="n">15</span><h4>Sesiones en la nube</h4><span class="st ok">confirmado en la 2.1.303</span></div>
   <code class="cmd">claude --cloud  ·  claude --teleport</code>
   <div class="lb">Qué cambió</div><p>Cada tarea recibe una máquina en la nube. Puedes abrir varias, cerrar la laptop y ellas siguen trabajando. Después, recuperas la sesión completa en tu computadora.</p>
   <div class="lb">Cómo implementarlo</div><ol><li>Empieza con claude --cloud "descripción de la tarea".</li><li>Sigue el progreso desde el navegador o la aplicación.</li><li>Recupérala con claude --teleport.</li><li>Comprueba si tu plan reanuda la tarea automáticamente cuando se renueva el límite de uso: si es así, consumirá el siguiente período sin preguntar.</li></ol>
-  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">OSWork v6.2 ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a></div>
+  <div class="lb">En ARCKHÉ</div><div class="ln"><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">OSWork v6.2 ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a></div>
 </article></div>
 </div>
 </div></section>
@@ -321,7 +322,7 @@ description: Relatório semanal de vendas da loja. Use quando pedirem o relatór
 </div></section>
 <section id="comunidade"><div class="wrap">
   <span class="chip">En la comunidad</span><h2>Lo que ARCKHÉ ya tiene sobre el tema</h2><p class="sub">Cursos, guías y kits abiertos que profundizan en cada capa.</p>
-  <div class="grupos"><div class="box grupo"><h3>Skills</h3><a href="https://eventos.ARCKHÉ.pro/skills/" target="_blank" rel="noopener">Área de Skills ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Skills v6 ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Auditar Skills ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Auditoria de Ablaçêo ↗</a></div><div class="box grupo"><h3>Modelo y costo</h3><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">cccache ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">5-mods ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Maestro Roteador ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">faxina-agentes ↗</a></div><div class="box grupo"><h3>Plan, pruebas y hooks</h3><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a><a href="https://eventos.ARCKHÉ.pro/execucao-longa/" target="_blank" rel="noopener">Área de Execución Longa ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Automaçêo &amp; Hooks ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">ARCKHÉ-mods ↗</a></div><div class="box grupo"><h3>Contexto y delegación</h3><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">skillmanager3x ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">agente-claude-codex ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Subagentes ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">7conselho ↗</a></div><div class="box grupo"><h3>En marcha sin ti</h3><a href="https://eventos.ARCKHÉ.pro/oswork/" target="_blank" rel="noopener">OSWork ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">OSWork v6.2 ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">LOOP-R ↗</a><a href="https://eventos.ARCKHÉ.pro/mods/" target="_blank" rel="noopener">Área de Mods ↗</a></div></div>
+  <div class="grupos"><div class="box grupo"><h3>Skills</h3><a href="https://eventos.ARCKHÉ.pro/skills/" target="_blank" rel="noopener">Área de Skills ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Skills v6 ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Auditar Skills ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Auditoria de Ablaçêo ↗</a></div><div class="box grupo"><h3>Modelo y costo</h3><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">cccache ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">5-mods ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Maestro Roteador ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">faxina-agentes ↗</a></div><div class="box grupo"><h3>Plan, pruebas y hooks</h3><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">Execuçêo Longa ↗</a><a href="https://eventos.ARCKHÉ.pro/execucao-longa/" target="_blank" rel="noopener">Área de Execución Longa ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Automaçêo &amp; Hooks ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">ARCKHÉ-mods ↗</a></div><div class="box grupo"><h3>Contexto y delegación</h3><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">skillmanager3x ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">agente-claude-codex ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">Subagentes ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">7conselho ↗</a></div><div class="box grupo"><h3>En marcha sin ti</h3><a href="https://eventos.ARCKHÉ.pro/oswork/" target="_blank" rel="noopener">OSWork ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/arckhe-/" target="_blank" rel="noopener">OSWork v6.2 ↗</a><a href="https://linnoff88-dev.github.io/arckhe-kit-15-comandos/guia/" target="_blank" rel="noopener">LOOP-R ↗</a><a href="https://eventos.ARCKHÉ.pro/mods/" target="_blank" rel="noopener">Área de Mods ↗</a></div></div>
 </div></section>
 <section id="video"><div class="wrap">
   <span class="chip">Video</span><h2>Los 15 cambios en video</h2><p class="sub">El video explicativo completo y un reel corto para compartir con quien todavía escribe prompts de trescientas líneas.</p>
@@ -341,7 +342,7 @@ description: Relatório semanal de vendas da loja. Use quando pedirem o relatór
 <footer>
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">Agentes</div><div class="pill">Gratis</div>
-    <p style="margin-top:18px">Kit de 15 comandos · guía y kit abiertos y gratuitos · <a href="https://github.com/linnoff88-dev/kit-15-comandos">linnoff88-dev/kit-15-comandos</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
+    <p style="margin-top:18px">Kit de 15 comandos · guía y kit abiertos y gratuitos · <a href="https://github.com/linnoff88-dev/arckhe-kit-15-comandos">linnoff88-dev/kit-15-comandos</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 <script>
