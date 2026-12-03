@@ -6,4 +6,4 @@
 - Kit download: [kit-15-comandos.zip](https://github.com/linnoff88-dev/arckhe-kit-15-comandos/releases/download/kit-v1.0.0/kit-15-comandos.zip) (templates in Portuguese)
 
 Five layers: skills · model and settings · plan and proof · context and delegation · running without you.
-Commands checked on Claude Code 2.1.303 (Oct 2026). MIT license · [ARCKHÉ AI](https://ARCKHÉ AI)
+Commands checked on Claude Code 2.1.303 (Oct 2026). MIT license · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
